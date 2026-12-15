@@ -1,60 +1,10 @@
 {
-  "club_info": {
-    "founded": "26 Октомври 1996 г.",
-    "facebook": "https://www.facebook.com/profile.php?id=100057614469563",
-    "iban": "BG79UBBS80021044604640",
-    "city": "гр. Ямбол",
-    "name": "The Riders MC",
-    "motto": "Ride Free Or Die",
-    "phone": "+359 895 530 757",
-    "bank_name": "UBB Bank",
-    "donation_reason": "Дарение за организиране на мероприятия на клуба",
-    "address": "ул. Граф Игнатиев 9",
-    "email": "theridersmc@abv.bg",
-    "about_text": "The Riders MC е създаден на 26 октомври 1996 г. в град Ямбол. Вече три десетилетия клубът обединява над 80 свободолюбиви мотористи, за които пътят, честта и братството са начин на живот. Мото клуба ни активно организира традиционни мото събори, благотворителни инициативи и кампании за безопасност на пътя."
-  },
   "slides": [
-    {
-      "image": "images/bg1.jpg",
-      "motto": "30 Години Братство",
-      "title": "THE RIDERS MC",
-      "subtitle": "Ямбол - От 1996г. на пътя"
-    },
-    {
-      "image": "images/bg5.jpg.jpg",
-      "motto": "Ямбол",
-      "title": "Бакаджик 2027",
-      "subtitle": "The Riders MC"
-    }
-  ],
-  "events": [
-    {
-      "date": "14 - 16 Май 2027 г.",
-      "title": "Традиционен Мото Събор — The Riders MC",
-      "location": "гр. Ямбол",
-      "description": "Три дни рок музика на живо, почетна обиколка, игри, студена бира и истинско рокерско братство! Очаквайте пълната програма скоро."
-    }
-  ],
-  "gallery": [
-    {
-      "image": "images/bg1.jpg",
-      "caption": "The Riders MC на пътя"
-    },
-    {
-      "image": "images/bg2.jpg",
-      "caption": "Факелно шествие"
-    },
-    {
-      "image": "images/bg3.jpg",
-      "caption": "Емблема The Riders MC"
-    }
+    { "motto": "Ride Free Or Die", "title": "THE RIDERS MC", "subtitle": "Ямбол • Основан на 26 Октомври 1996 г.", "image": "images/bg1.jpg" }
   ],
   "shop": [
-    {
-      "name": "Официална фен тениска",
-      "price": "10 Евро",
-      "description": "100% памук, размери S, M, L, XL, XXL",
-      "image": "images/bg4.jpg.jpg"
-    }
-  ]
+    { "name": "Официална фен тениска (Support)", "price": "10 EUR", "image": "images/teniska.jpg" }
+  ],
+  "donate": { "holder": "Сдружение The Riders MC", "bank": "", "iban": "", "reason": "Дарение за организиране на мероприятия" },
+  "contact": { "president": "Добри Добрев", "phone": "0895530757", "email": "theridersmc@abv.bg", "facebook": "https://facebook.com" }
 }
