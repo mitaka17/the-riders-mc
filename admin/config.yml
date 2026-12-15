@@ -6,65 +6,75 @@ media_folder: "images"
 public_folder: "images"
 
 collections:
-  - name: "settings"
-    label: "Настройки и Съдържание на сайта"
+  - name: "site_settings"
+    label: "Управление на целия сайт"
     files:
-      - label: "Всички секции на сайта"
-        name: "site_data"
+      - label: "Настройки, Снимки, Магазин и Контакти"
+        name: "main_data"
         file: "data/site-data.json"
         fields:
-          - label: "Начален слайдър (Фонови снимки)"
+          - label: "1. Начален слайдър (Фонови снимки)"
             name: "slides"
             widget: "list"
-            fields:
-              - {label: "Мото / Малък надпис отгоре", name: "motto", widget: "string", required: false}
-              - {label: "Голямо заглавие", name: "title", widget: "string", required: false}
-              - {label: "Подзаглавие / Текст", name: "description", widget: "string", required: false}
-              - {label: "Фонова снимка", name: "image", widget: "image", required: false}
-
-          - label: "За клуба (Текст)"
-            name: "about"
-            widget: "text"
             required: false
+            fields:
+              - { label: "Мото / Надпис отгоре", name: "motto", widget: "string", required: false }
+              - { label: "Голямо заглавие", name: "title", widget: "string", required: false }
+              - { label: "Подзаглавие / Текст", name: "subtitle", widget: "string", required: false }
+              - { label: "Фонова снимка", name: "image", widget: "image", required: false }
 
-          - label: "Събития"
+          - label: "2. За клуба (История и информация)"
+            name: "about"
+            widget: "object"
+            required: false
+            fields:
+              - { label: "Заглавие", name: "title", widget: "string", default: "За Клуба", required: false }
+              - { label: "Текст за клуба", name: "text", widget: "text", required: false }
+
+          - label: "3. Събития и Мото Събори"
             name: "events"
             widget: "list"
+            required: false
             fields:
-              - {label: "Име на събитието", name: "title", widget: "string", required: false}
-              - {label: "Дата", name: "date", widget: "string", required: false}
-              - {label: "Място", name: "location", widget: "string", required: false}
-              - {label: "Описание", name: "description", widget: "text", required: false}
+              - { label: "Име на събитието", name: "title", widget: "string", required: false }
+              - { label: "Дата и място", name: "date", widget: "string", required: false }
+              - { label: "Описание", name: "description", widget: "text", required: false }
 
-          - label: "Галерия (Снимки)"
+          - label: "4. Галерия (Снимки)"
             name: "gallery"
             widget: "list"
+            required: false
             fields:
-              - {label: "Снимка", name: "image", widget: "image", required: false}
-              - {label: "Описание на снимката", name: "caption", widget: "string", required: false}
+              - { label: "Снимка", name: "image", widget: "image", required: false }
+              - { label: "Кратко описание (по желание)", name: "caption", widget: "string", required: false }
 
-          - label: "Фен Шоп (Артикули)"
+          - label: "5. Фен Шоп (Артикули за продажба)"
             name: "shop"
             widget: "list"
+            required: false
             fields:
-              - {label: "Име на артикула", name: "name", widget: "string", required: false}
-              - {label: "Цена (напр. 10 Евро / 20 лв.)", name: "price", widget: "string", required: false}
-              - {label: "Описание / Размери", name: "description", widget: "string", required: false}
-              - {label: "Снимка на артикула", name: "image", widget: "image", required: false}
+              - { label: "Име на артикула", name: "name", widget: "string", required: false }
+              - { label: "Цена (напр. 10 EUR / 20 лв.)", name: "price", widget: "string", required: false }
+              - { label: "Описание / Размери", name: "description", widget: "string", required: false }
+              - { label: "Снимка на артикула", name: "image", widget: "image", required: false }
 
-          - label: "Дарения (Банкова сметка)"
-            name: "donations"
+          - label: "6. Дарения (Банкова сметка)"
+            name: "donate"
             widget: "object"
+            required: false
             fields:
-              - {label: "Титуляр на сметката", name: "holder", widget: "string", required: false}
-              - {label: "Име на банката", name: "bank", widget: "string", required: false}
-              - {label: "IBAN", name: "iban", widget: "string", required: false}
+              - { label: "Титуляр на сметката", name: "holder", widget: "string", default: "Сдружение The Riders MC", required: false }
+              - { label: "Банка", name: "bank", widget: "string", required: false }
+              - { label: "IBAN номер", name: "iban", widget: "string", required: false }
+              - { label: "Основание за превод", name: "reason", widget: "string", default: "Дарение за организиране на мероприятия", required: false }
 
-          - label: "Контакти (Най-отдолу)"
-            name: "contacts"
+          - label: "7. Контакти"
+            name: "contact"
             widget: "object"
+            required: false
             fields:
-              - {label: "Адрес на клубната къща", name: "address", widget: "string", required: false}
-              - {label: "Телефон за връзка", name: "phone", widget: "string", required: false}
-              - {label: "Имейл адрес", name: "email", widget: "string", required: false}
-              - {label: "Линк към Facebook страницата", name: "facebook", widget: "string", required: false}
+              - { label: "Адрес на клубната къща", name: "address", widget: "string", default: "гр. Ямбол, ул. „Граф Игнатиев“ 9", required: false }
+              - { label: "Председател", name: "president", widget: "string", default: "Добри Добрев", required: false }
+              - { label: "Телефон", name: "phone", widget: "string", default: "0895530757", required: false }
+              - { label: "Имейл", name: "email", widget: "string", default: "theridersmc@abv.bg", required: false }
+              - { label: "Facebook страница (линк)", name: "facebook", widget: "string", default: "https://www.facebook.com/profile.php?id=100057614469563", required: false }
